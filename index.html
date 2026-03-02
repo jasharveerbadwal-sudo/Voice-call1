@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pro Voice Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔥 Pro Voice Call</h1>
+
+    <input type="text" id="username" placeholder="Enter Your Username">
+    <br><br>
+    <input type="text" id="roomId" placeholder="Enter Room ID">
+    <br><br>
+
+    <button onclick="joinRoom()">Join Room</button>
+
+    <div class="call-controls">
+      <button onclick="startCall()">Start Call</button>
+      <button onclick="toggleMute()" id="muteBtn">Mute</button>
+      <button onclick="endCall()" class="end">End Call</button>
+    </div>
+
+    <p id="status">Status: Waiting</p>
+    <p id="timer">00:00</p>
+  </div>
+
+  <script src="https://unpkg.com/peerjs@1.4.7/dist/peerjs.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

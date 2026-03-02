@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #1e1e1e, #000);
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+input {
+  padding: 12px;
+  width: 240px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#muteBtn {
+  background: orange;
+  color: black;
+}
+
+.end {
+  background: red;
+  color: white;
+}
+
+#timer {
+  font-size: 24px;
+  margin-top: 15px;
+  color: #00ffcc;
+}
